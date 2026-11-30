@@ -14,21 +14,36 @@ Use `create_array` to allocate an array, read five integers into it, and pass it
 
 Allocate one `Person` with an embedded `char name[101]` array. The allocation for the structure includes the name array and the `year` member. Use `p1->name` to access the name through the pointer and `free(p1)` to release the entire structure.
 
+![Visualization](images/1a.gif)
+![Visualization](images/1b.gif)
+
 ## `04 dma.c`
 
 Allocate one `Person` and allocate its name string separately. The `char *name` member stores the address of the characters. Allocate `strlen(buffer) + 1` bytes so the copied name has room for the null terminator. Free the name before freeing the structure.
+
+![Visualization](images/2a.gif)
+![Visualization](images/2b.gif)
 
 ## `05 dma.c`
 
 Declare a local `Person p1` and dynamically allocate its name string. Use `p1.name` to access the pointer member. Free the name string when finished. The local structure's lifetime ends when `main` returns.
 
+![Visualization](images/3a.gif)
+![Visualization](images/3b.gif)
+
 ## `06 dma.c`
 
 Allocate one contiguous array of `Person` values using a `Person *`. Each `people[i]` is a structure, so use `people[i].name` to access its separately allocated name. Free each name, then free the array once.
 
+![Visualization](images/4a.gif)
+![Visualization](images/4b.gif)
+
 ## `07 dma.c`
 
 Allocate an array of `Person *` pointers using a `Person **`. Allocate each `Person` separately and then allocate its name. Each `people[i]` is a pointer, so use `people[i]->name`. Free each name and its `Person`, then free the pointer array.
+
+![Visualization](images/5a.gif)
+![Visualization](images/5b.gif)
 
 ## `08 dma.c`
 

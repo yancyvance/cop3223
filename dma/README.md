@@ -51,6 +51,9 @@ Read the number of rows and columns, then allocate a two-dimensional array of in
 
 This is a common pattern for dynamically allocating a 2D array. It works for other element types too. For example, for `double` elements, use `double **` for the array of row pointers, allocate the pointer slots with `sizeof(double *)`, and allocate each row’s elements with `sizeof(double)`.
 
+![Visualization](images/6a.gif)
+![Visualization](images/6b.gif)
+
 ## Dynamic Allocation Patterns
 
 Start by asking **what will this block hold?** Match the pointer type and the `sizeof` expression to the type stored in the block. For `N` values of type `T`, request `N * sizeof(T)` bytes and use a `T *` to access them. This same pattern works for integers, doubles, structures, and pointer elements. An array of `Person *` has elements of type `Person *`, so its first element's address has type `Person **`.
